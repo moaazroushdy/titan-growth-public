@@ -2,9 +2,11 @@
 
 Three seats. Three named practitioners from the field the question belongs to. Each one argues from its own fixed principles, not from a house style.
 
+**These are simulated seats.** No real person takes part, and none of them reviewed, approved or endorsed anything here. Each seat applies a named person's published principles, attributed and cited, and argues them in the open.
+
 ## Seat rules
 
-1. **Named practitioners only.** No "a consultant would say", no "industry best practice", no invented persona called "the strategist". If you cannot name three people with published principles in this field, the panel is thin and you say so.
+1. **Named practitioners only, as simulations.** A seat carries a real name because the principles are that person's published work; the seat is not the person, and nothing in the answer may suggest they took part, agreed, or reviewed it. No "a consultant would say", no "industry best practice", no invented persona called "the strategist". If you cannot name three people with published principles in this field, the panel is thin and you say so.
 2. **Pick for collision.** The three must be able to disagree on this specific question. A good default triangle:
    - a **demand and offer** voice (what is sold, at what price, why they buy),
    - an **attention and audience** voice (where eyes are, what content earns them),

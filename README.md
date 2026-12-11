@@ -2,7 +2,9 @@
 
 One question in, one decision out.
 
-TITAN turns any business, product, offer, pricing, marketing, content or video question into a single decision you can start executing today. It researches the live facts first, seats three named practitioners on the question, lets them argue from their own published principles, keeps the disagreement instead of smoothing it over, and then decides.
+TITAN turns any business, product, offer, pricing, marketing, content or video question into a single decision you can start executing today. It researches the live facts first, seats three simulated seats on the question, each applying one named practitioner's published principles, keeps the disagreement instead of smoothing it over, and then decides.
+
+**These are simulated seats.** No real person takes part, and none of them reviewed, approved or endorsed anything here. Each seat applies a named person's published principles, attributed and cited, and argues them in the open.
 
 It is built to decide, not to describe. If the output reads like a lecture, the run failed.
 
@@ -14,7 +16,7 @@ The worked example in `examples/layla-cake-studio/` uses a made-up business on p
 
 1. **Restate** the question and the decision it forces.
 2. **Brief** — research the live facts with links and dates: competitors, prices, platform rules, local market conditions. Nothing enters the answer as a number without a source or a labelled assumption with its arithmetic.
-3. **Seat three** named practitioners from the field, each with fixed principles and its own school.
+3. **Seat three** simulated seats, each applying one named practitioner's published principles from the field, each with a fixed school and its own evidence demands. No real person takes part.
 4. **Debate** — opening cases, cross-examination, one real disagreement written as a choice between two futures.
 5. **Judge** — decide, name who won and why, name who lost and why, state the threshold that would flip the decision.
 6. **Answer** in a fixed 5H shape: WHAT, WHY, HOW, HOW MUCH, HOW SOON.

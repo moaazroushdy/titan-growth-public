@@ -8,7 +8,7 @@
 - 16 cakes a month at EGP 900, cost EGP 380 a cake, capacity 20. Taken from the order book; confirm against the last three months of receipts
 - Demand is only mildly price-sensitive because the buyer is buying a celebration, not a snack. Unverified. The 30-day order count is the test
 
-⚔️ **DEBATE:**
+⚔️ **DEBATE** (simulated seats applying each person's published principles; none of them took part):
 - **Hormozi seat:** she is capacity-bound at 20 cakes, so volume cannot save her. Price and packaging are the only levers left: raise to 1,100, add an add-on that removes a real obstacle, and she can lose four orders and still be even.
 - **Gary Vaynerchuk seat:** charging a small audience more before giving it more thins the enquiries, and the seller misreads that as a poor market. Grow the audience first, raise the price to a warmer room.
 - **Blair Enns seat:** this is a celebration business priced like a bakery. The free 30-minute DM is the diagnosis, and price is the first thing discussed because nothing else has been sold. Raise the price, sell the occasion, and never enter a category where the supermarket sets the price.

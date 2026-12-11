@@ -2,6 +2,8 @@
 
 ## Seats
 
+**These are simulated seats.** No real person takes part, and none of them reviewed, approved or endorsed anything here. Each seat applies a named person's published principles, attributed and cited, and argues them in the open.
+
 | Seat | Field | Why this seat | Source of its principles |
 | --- | --- | --- | --- |
 | Alex Hormozi seat | Offers, pricing, monetisation | The question is a pricing and packaging question, which is this seat's home ground | $100M Offers / $100M Leads, as published |

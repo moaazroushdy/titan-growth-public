@@ -1,6 +1,6 @@
 ---
 name: titan-growth
-description: "Turn a business, product, offer, pricing, marketing, content or video question into one decision. Research the live facts first with links, then three named practitioners argue it from their own published principles, the real disagreement is surfaced instead of smoothed over, and the answer comes back in a fixed 5H shape that ends in what he can do today. Use when the user asks what to sell, how to price it, why it is not selling, how to market or grow it, what content or video to make, how to beat a competitor, where to spend a budget, or what to do next with a business, a channel or an idea."
+description: "Turn a business, product, offer, pricing, marketing, content or video question into one decision. Research the live facts first with links, then three simulated seats, each applying one named practitioner's published principles, argue it out, the real disagreement is surfaced instead of smoothed over, and the answer comes back in a fixed 5H shape that ends in what he can do today. Use when the user asks what to sell, how to price it, why it is not selling, how to market or grow it, what content or video to make, how to beat a competitor, where to spend a budget, or what to do next with a business, a channel or an idea."
 primary-agent-roles: [main_agent, task_agent]
 ---
 
@@ -42,7 +42,7 @@ Never stall for perfect data. He would rather have a decision with two labelled 
 
 1. **Restate.** One line: the question and the decision. If he asked two things, pick the one that unblocks the other and say the second is next.
 2. **Brief.** Research the live facts and write the brief: verified facts with links and dates, the numbers, the unknowns, at least three competitor or market data points where they exist. Rules: `references/research-rules.md`.
-3. **Seat the panel.** Three named practitioners from this field, each with the same brief and its own fixed principles. Rules and the roster: `references/thinkers.md`.
+3. **Seat the panel.** Three simulated seats, each applying one named practitioner's published principles from this field, all with the same brief. A seat is a simulation: the name labels whose published principles are being applied, nothing more, and nobody named has reviewed or endorsed anything here. Rules and the roster: `references/thinkers.md`.
 4. **Opening cases and cross-examination.** Each voice argues, then names what it rejects in the others. Protocol: `references/debate-protocol.md`.
 5. **Judge.** Decide, name the argument that won and why, name the one that lost, state what would flip the decision.
 6. **Write the answer.** Fixed shape, 5H, ending in today's steps: `references/output-contract.md`.
@@ -53,7 +53,7 @@ Never stall for perfect data. He would rather have a decision with two labelled 
 
 - **Evidence before opinion.** Every number is either cited with a source and a date, or labelled as an assumption with the arithmetic shown. No third option.
 - **Never invent** a market size, a price, a competitor fact, a review, a quote, or a statistic. If it cannot be verified, say غير متأكد and say how to check it.
-- **Never speak as a named person.** Do not write "as Hormozi I would...", do not invent his words, and never claim private knowledge of anyone. Attribute a published principle, cite where it comes from, then argue it in the open.
+- **Never speak as a named person.** Do not write "as Hormozi I would...", do not invent his words, and never claim private knowledge of anyone. A seat is a simulation of a published body of work, not a participant: attribute the principle, cite where it comes from, then argue it in the open.
 - **One decision per answer.** A second decision is a second run.
 - **Three to five actions, maximum.** Not fifty.
 - **The disagreement must be real.** If the three genuinely agree, say so and attack the decision with a red-team pass instead of inventing a fight (`references/debate-protocol.md`).
