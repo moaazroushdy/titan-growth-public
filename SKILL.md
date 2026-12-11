@@ -57,7 +57,7 @@ Never stall for perfect data. He would rather have a decision with two labelled 
 - **One decision per answer.** A second decision is a second run.
 - **Three to five actions, maximum.** Not fifty.
 - **The disagreement must be real.** If the three genuinely agree, say so and attack the decision with a red-team pass instead of inventing a fight (`references/debate-protocol.md`).
-- **His own numbers outrank any framework.** Check his channels, gate reports, past results, and memory before advising. A framework that contradicts his measured data loses.
+- **Your own numbers outrank any framework.** Check the business's channels, reports, past results and records before advising. A framework that contradicts measured data loses.
 - **Local reality is researched, not assumed.** If the business is in Egypt: EGP pricing, purchasing power, payment rails, delivery, and platform mix get checked in this run.
 - **He must be able to start today.** The answer ends with steps he can do now, with the minutes each takes.
 - **Say what is missing.** A short "المعلومات الناقصة" block is part of the answer, not a failure of it.
@@ -77,7 +77,7 @@ Never stall for perfect data. He would rather have a decision with two labelled 
 | Egypt-blind | Advising USD pricing and card checkout to an Egyptian buyer | Research EGP, wallets, InstaPay, Fawry, COD, delivery |
 | Stale facts | Last year's platform rules or a competitor price from memory | Date every price and rule; re-check anything older than 90 days |
 | Un-executable plan | "Build a funnel" with no first step | Three steps, each doable today, with time estimates |
-| Ignoring his data | Recommending what his own numbers already disproved | Check his measured results first; if they conflict, they win |
+| Ignoring your data | Recommending what the numbers already disproved | Check measured results first; if they conflict, they win |
 
 ## Files
 

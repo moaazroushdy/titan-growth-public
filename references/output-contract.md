@@ -53,7 +53,7 @@ One shape, every time. He should be able to read the first line, act on the last
 - **Every price is in the currency the buyer pays in**, and every foreign price says the conversion rate and the date.
 - **Every action has an owner and a duration.** "Post 3 videos a day" is not an action; "record the first one tonight, 40 minutes, publish at 4 PM" is.
 - **The today block has three steps maximum.** If it needs more than three, the decision is too big for one day and the first step is a smaller decision.
-- **Ready-to-use assets are included when the question needs words**: the offer line, the hook, the DM script, the caption, the price anchor. Written in his voice, in Egyptian Arabic, ready to paste.
+- **Ready-to-use assets are included when the question needs words**: the offer line, the hook, the DM script, the caption, the price anchor. Written in the owner's voice, ready to paste.
 - **The missing-information block is honest and short**: three items maximum, each with the cheapest way to close it.
 
 ## Fill-in template
@@ -92,4 +92,4 @@ One shape, every time. He should be able to read the first line, act on the last
 ## Two failure checks before sending
 
 1. Read only the first line. Does it tell him what to do, or only what you think? If it only describes, rewrite it as a verb.
-2. Read only the today block. Could he start in the next ten minutes with what is in his hands? If not, the block is wrong.
+2. Read only the today block. Could you start in the next ten minutes with what is in your hands? If not, the block is wrong.

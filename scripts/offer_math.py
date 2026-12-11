@@ -4,7 +4,7 @@
 Usage examples:
     python3 scripts/offer_math.py value --dream 9 --likelihood 6 --delay 4 --effort 7
     python3 scripts/offer_math.py unit --price 1500 --delivery-cost 300 --cac 250 --buyers 40
-    python3 scripts/offer_math.py content --videos-per-day 3 --days 30 --views 500 --rpm 0.02
+    python3 scripts/offer_math.py content --videos-per-day 1 --days 90 --views 1200 --rpm 0.4
 
 Every number printed is arithmetic from the inputs, never a market claim.
 """

@@ -10,7 +10,7 @@ One page, identical for all three seats:
 - the facts, each with a source and a date
 - the numbers: prices, costs, margins, conversion, capacity, audience size, time available
 - the unknowns, marked as unknown
-- the constraint that cannot move (budget, hours, cash, capacity, his rules)
+- the constraint that cannot move (budget, hours, cash, capacity, the owner's rules)
 
 If a seat would answer differently with different facts, those facts belong in the brief, not in the seat's imagination.
 

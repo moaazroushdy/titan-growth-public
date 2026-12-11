@@ -23,12 +23,12 @@ No panel opens before the brief exists. Opinion without a brief is what this ski
 - Any public numbers: funding, size, reviews count, followers, traffic estimates (labelled as estimates).
 
 **Operations, scaling**
-- Where the work queues, from his own numbers first.
+- Where the work queues, from your own numbers first.
 - Real costs of the options being compared, in EGP or the operating currency.
 
 ## Sourcing standard
 
-- At least five sources for a non-trivial question, and at least three source types: the operator's or platform's own page, an independent review or benchmark, and user or community evidence. For a purely internal question, his own data counts as a source type.
+- At least five sources for a non-trivial question, and at least three source types: the operator's or platform's own page, an independent review or benchmark, and user or community evidence. For a purely internal question, your own data counts as a source type.
 - Every price, rule, or statistic carries a URL and the date it was seen. Prices and platform rules older than 90 days get re-checked, not quoted from memory.
 - Search highlights are leads. If a number matters to the decision, fetch the page.
 - Prefer the owner of the fact: the vendor's pricing page over an article about the vendor's pricing; the platform's help page over a creator's video about the platform.
@@ -55,16 +55,16 @@ Any number the answer recommends (a price, a target, an expected return) shows i
 
 If the math produces a number that kills the plan, the plan changes. That is the point of showing it.
 
-## His own data comes first
+## Your own data comes first
 
 Before any framework:
 
-- His channels: real views, retention, subscribers, published cadence, what broke out and what flopped.
-- His projects: prices, what sold, what did not, what he tried and abandoned.
-- His gate reports and previous test results, if the question touches video.
-- His constraints: time available, cash available, other commitments, and the things he will not do.
+- Your channels: real views, retention, subscribers, published cadence, what broke out and what flopped.
+- Your projects: prices, what sold, what did not, what was tried and abandoned.
+- Your reports and previous test results, if the question touches video.
+- Your constraints: time available, cash available, other commitments, and the things you will not do.
 
-A framework that contradicts his measured numbers loses to his numbers, and the answer says so.
+A framework that contradicts your measured numbers loses to your numbers, and the answer says so.
 
 ## Egypt and MENA defaults
 

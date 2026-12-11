@@ -57,7 +57,7 @@ python3 scripts/check_answer.py /tmp/titan/layla-price-rise/answer.md
 # the arithmetic behind an offer, a unit economics check, or a content plan
 python3 scripts/offer_math.py value --dream 9 --likelihood 6 --delay 4 --effort 7
 python3 scripts/offer_math.py unit --price 1500 --delivery-cost 300 --cac 250 --buyers 40
-python3 scripts/offer_math.py content --videos-per-day 3 --days 30 --views 500 --rpm 0.02
+python3 scripts/offer_math.py content --videos-per-day 1 --days 90 --views 1200 --rpm 0.4
 ```
 
 `check_answer.py` exits non-zero when the answer is missing the decision, has no source link, gives more than three things to do today, or starts speaking as a named person. Wire it into whatever sends the answer.
