@@ -1,6 +1,6 @@
 ---
 name: titan-growth
-description: "Turn a business, product, offer, pricing, marketing, content or video question into one decision. Research the live facts first with links, then three simulated seats, each applying one named practitioner's published principles, argue it out, the real disagreement is surfaced instead of smoothed over, and the answer comes back in a fixed 5H shape that ends in what he can do today. Use when the user asks what to sell, how to price it, why it is not selling, how to market or grow it, what content or video to make, how to beat a competitor, where to spend a budget, or what to do next with a business, a channel or an idea."
+description: "Turn a business, product, offer, pricing, marketing, content or video question into one decision. Research the live facts first with links, then three simulated seats, each applying one named practitioner's published principles, argue it out, the real disagreement is surfaced instead of smoothed over, and the answer comes back in a fixed 5H shape that ends in what you can do today. Use when the user asks what to sell, how to price it, why it is not selling, how to market or grow it, what content or video to make, how to beat a competitor, where to spend a budget, or what to do next with a business, a channel or an idea."
 primary-agent-roles: [main_agent, task_agent]
 ---
 
